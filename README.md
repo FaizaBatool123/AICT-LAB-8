@@ -1,6 +1,6 @@
 # AICT Lab 8 - Git and GitHub
 Student: Your Name
-Section: BSAI FALL 2026
+Student: Maryam(BSAI)
 ## About
 This repository contains my practice work for the AICT lab on
 version control with Git and GitHub.
